@@ -52,7 +52,7 @@ Client and product code is private. I am happy to walk you through the architect
 ## Before freelancing
 
 - **Module Lead, Silver Touch Technologies** (Jan to Dec 2026): Laravel workflows for the [National Medical Commission](https://nmc.org.in) platform, with payments and eSign
-- **Module Lead, Xicom Technologies and its sibling company Alcax Solutions** (Nov 2020 to Nov 2025): [GoGMGo](https://gogmgo.com), a Singapore-based [cloud ERP](https://erp.gogmgo.com) covering POS, accounting, inventory and labour
+- **Module Lead, Xicom Technologies and its sibling company Alcax Solutions** (Nov 2020 to Nov 2025): [GoGMGo](https://gogmgo.com), a Singapore-based cloud ERP covering POS, accounting, inventory and labour
 - **Software Developer, Silver Touch Technologies** (from Jul 2017): PHP, CakePHP and Laravel applications for finance and public-sector clients
 
 ## Tech I use
