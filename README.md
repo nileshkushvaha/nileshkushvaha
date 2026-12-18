@@ -78,6 +78,7 @@ I am a lead developer in New Delhi, India, available for freelance work, and the
 
 ## Public code
 
+- [nestjs-react-booking-demo](https://github.com/nileshkushvaha/nestjs-react-booking-demo): a booking app in NestJS and React where two people can never book the same time, with login and tests
 - [laravel-razorpay-demo](https://github.com/nileshkushvaha/laravel-razorpay-demo): Razorpay payments, webhooks and refunds in Laravel 13, with tests
 - [laravel-production-checklist](https://github.com/nileshkushvaha/laravel-production-checklist): what to check before a Laravel app goes live, and when upgrading to Laravel 13
 
