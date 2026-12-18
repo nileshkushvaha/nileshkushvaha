@@ -5,7 +5,7 @@ Laravel · React · Next.js · NestJS · New Delhi, India
 
 I build, modernise and support web applications for founders and small businesses. I have worked with PHP since 2017, on ERP, POS, government and finance platforms, and I now take on freelance projects full time.
 
-**Available for new projects:** [send me a message](https://nileshkushvaha.com/#contact) · [portfolio](https://nileshkushvaha.com) · [LinkedIn](https://www.linkedin.com/in/nileshkushvaha)
+**Available for new projects:** [send me a message](https://nileshkushvaha.com/#contact) · [nilesh@cloudsoftzone.com](mailto:nilesh@cloudsoftzone.com) · [portfolio](https://nileshkushvaha.com) · [LinkedIn](https://www.linkedin.com/in/nileshkushvaha)
 
 ## What I can help with
 
@@ -29,8 +29,8 @@ I build, modernise and support web applications for founders and small businesse
 | --- | --- | --- |
 | [Melbourne Sphere](https://melbournesphere.com) | Business directory and local guides for Melbourne, Australia | Next.js, NestJS, Prisma, MySQL |
 | [SIRI Education](https://sirieducation.com) | 1-on-1 tutoring platform with booking, payments, wallet and instructor payouts | Laravel, Filament, Livewire |
-| LogiMart | Logistics website with shipment tracking, quotation leads and a CMS | Laravel, Filament |
-| CA Manish Maurya | Chartered accountant website with consultation requests, blog and a CMS | Laravel, Filament, Livewire |
+| [LogiMart](https://logimart.co.in) | Logistics website with shipment tracking, quotation leads and a CMS | Laravel, Filament |
+| [CA Manish Maurya](https://manishmauryaca.com) | Chartered accountant website with consultation requests, blog and a CMS | Laravel, Filament, Livewire |
 
 Client and product code is private. I am happy to walk you through the architecture on a call.
 
