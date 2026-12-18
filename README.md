@@ -1,49 +1,80 @@
-# Nilesh Kushvaha
+<a href="https://nileshkushvaha.com"><img src="assets/banner.svg" width="100%" alt="Nilesh Kushvaha. Full stack developer. I build, fix and upgrade web apps."></a>
 
-**Laravel developer: I fix and upgrade Laravel apps and build custom web apps. Founder, [Cloudsoft Zone](https://www.cloudsoftzone.com).**
+I am a freelance developer in New Delhi, India, and the founder of [Cloudsoft Zone](https://www.cloudsoftzone.com). In 10+ years I have worked on ERP, POS, government and finance platforms.
 
-10+ years across ERP, POS, government and finance platforms. Based in New Delhi, India, and freelancing full time.
+<a href="https://nileshkushvaha.com/#contact"><img src="assets/button-project.svg" height="40" alt="Start a project"></a>&nbsp;&nbsp;<a href="https://nileshkushvaha.com/#health-check"><img src="assets/button-check.svg" height="40" alt="Free Laravel health check"></a>
 
-**Hire me:** [get a free Laravel health check](https://nileshkushvaha.com/#health-check) · [send me a message](https://nileshkushvaha.com/#contact) · [nilesh@cloudsoftzone.com](mailto:nilesh@cloudsoftzone.com) · [LinkedIn](https://www.linkedin.com/in/nileshkushvaha)
+[nilesh@cloudsoftzone.com](mailto:nilesh@cloudsoftzone.com) · [LinkedIn](https://www.linkedin.com/in/nileshkushvaha) · [nileshkushvaha.com](https://nileshkushvaha.com)
 
 ## What I can help with
 
 - **Laravel repair and upgrades:** slow pages, failing jobs, old versions, unfinished code
-- **Custom web applications:** from database design and API to admin panel and public site
-- **Payments and integrations:** Razorpay, Stripe, NTT DATA, SBI, C-DAC eSign and third-party APIs
-- **Automation and production support:** queues, scheduled jobs, deployment, backups and monitoring
+- **Custom web apps:** database, API, admin panel and public site
+- **React, Next.js, Node.js and NestJS:** new screens, APIs, or fixes in an existing app
+- **Databases:** slow MySQL or PostgreSQL queries, indexes and safe data migration
+- **WordPress:** new sites, fixes, updates and speed work
+- **Payments and integrations:** Razorpay, Stripe, NTT DATA, SBI, C-DAC eSign and other APIs
+- **Deployment and support:** Linux servers, queues, backups and monitoring
 
-## Recent work
+[See all packages](https://nileshkushvaha.com/#packages)
+
+## Client work
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://calendarsphere.com"><img src="assets/calendar-sphere.jpg" alt="Calendar Sphere home page"><br>Calendar Sphere</a></td>
-    <td width="33%" align="center"><a href="https://www.cloudsoftzone.com"><img src="assets/cloudsoft-zone.jpg" alt="Cloudsoft Zone home page"><br>Cloudsoft Zone</a></td>
-    <td width="33%" align="center"><a href="https://adelaidesphere.com"><img src="assets/adelaide-sphere.jpg" alt="Adelaide Sphere home page"><br>Adelaide Sphere</a></td>
+    <td width="50%" valign="top">
+      <a href="https://sirieducation.com"><img src="assets/siri-education.jpg" alt="SIRI Education home page"></a><br>
+      <b><a href="https://sirieducation.com">SIRI Education</a></b><br>
+      1-on-1 tutoring platform with booking, payments, wallet and instructor payouts<br>
+      <sub>Laravel, Filament, Livewire</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://logimart.co.in"><img src="assets/logimart.jpg" alt="LogiMart home page"></a><br>
+      <b><a href="https://logimart.co.in">LogiMart</a></b><br>
+      Logistics website with shipment tracking, quotation leads and a CMS<br>
+      <sub>Laravel, Filament</sub>
+    </td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="https://sirieducation.com"><img src="assets/siri-education.jpg" alt="SIRI Education home page"><br>SIRI Education</a></td>
-    <td width="33%" align="center"><a href="https://logimart.co.in"><img src="assets/logimart.jpg" alt="LogiMart home page"><br>LogiMart</a></td>
-    <td width="33%" align="center"><a href="https://manishmauryaca.com"><img src="assets/ca-manish-maurya.jpg" alt="CA Manish Maurya home page"><br>CA Manish Maurya</a></td>
+    <td width="50%" valign="top">
+      <a href="https://melbournesphere.com"><img src="assets/melbourne-sphere.jpg" alt="Melbourne Sphere home page"></a><br>
+      <b><a href="https://melbournesphere.com">Melbourne Sphere</a></b><br>
+      Business directory and local guides for Melbourne, Australia<br>
+      <sub>Next.js, NestJS, Prisma, MySQL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://manishmauryaca.com"><img src="assets/ca-manish-maurya.jpg" alt="CA Manish Maurya home page"></a><br>
+      <b><a href="https://manishmauryaca.com">CA Manish Maurya</a></b><br>
+      Chartered accountant website with consultation requests, blog and a CMS<br>
+      <sub>Laravel, Filament, Livewire</sub>
+    </td>
   </tr>
 </table>
 
 ## Products I run
 
-| Product | What it does | Built with |
-| --- | --- | --- |
-| [Calendar Sphere](https://calendarsphere.com) | Printable calendar and planner maker that creates vector PDFs in the browser | Astro, TypeScript, Preact |
-| [Cloudsoft Zone](https://www.cloudsoftzone.com) | Developer guides and an editor-checked software directory | Next.js, NestJS, Prisma, MySQL |
-| [Adelaide Sphere](https://adelaidesphere.com) | Local business directory and guides for Adelaide, Australia | Next.js, NestJS, Prisma, MySQL |
-
-## Client work
-
-| Project | What I built | Built with |
-| --- | --- | --- |
-| [Melbourne Sphere](https://melbournesphere.com) | Business directory and local guides for Melbourne, Australia | Next.js, NestJS, Prisma, MySQL |
-| [SIRI Education](https://sirieducation.com) | 1-on-1 tutoring platform with booking, payments, wallet and instructor payouts | Laravel, Filament, Livewire |
-| [LogiMart](https://logimart.co.in) | Logistics website with shipment tracking, quotation leads and a CMS | Laravel, Filament |
-| [CA Manish Maurya](https://manishmauryaca.com) | Chartered accountant website with consultation requests, blog and a CMS | Laravel, Filament, Livewire |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://calendarsphere.com"><img src="assets/calendar-sphere.jpg" alt="Calendar Sphere home page"></a><br>
+      <b><a href="https://calendarsphere.com">Calendar Sphere</a></b><br>
+      Printable calendar and planner maker that creates vector PDFs in the browser<br>
+      <sub>Astro, TypeScript, Preact</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.cloudsoftzone.com"><img src="assets/cloudsoft-zone.jpg" alt="Cloudsoft Zone home page"></a><br>
+      <b><a href="https://www.cloudsoftzone.com">Cloudsoft Zone</a></b><br>
+      Developer guides and an editor-checked software directory<br>
+      <sub>Next.js, NestJS, Prisma, MySQL</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://adelaidesphere.com"><img src="assets/adelaide-sphere.jpg" alt="Adelaide Sphere home page"></a><br>
+      <b><a href="https://adelaidesphere.com">Adelaide Sphere</a></b><br>
+      Local business directory and guides for Adelaide, Australia<br>
+      <sub>Next.js, NestJS, Prisma, MySQL</sub>
+    </td>
+  </tr>
+</table>
 
 Client and product code is private. I am happy to walk you through the architecture on a call.
 
@@ -55,7 +86,9 @@ Client and product code is private. I am happy to walk you through the architect
 
 ## Tech I use
 
-PHP · Laravel · Livewire · Filament · React · Next.js · NestJS · MySQL
+- **Backend:** PHP, Laravel, CakePHP, Node.js, NestJS, Express
+- **Frontend:** React, Next.js, Astro, TypeScript, Tailwind CSS, Livewire, Filament
+- **Data:** MySQL, PostgreSQL, Redis, Prisma, Eloquent
 
 ## Latest from the blog
 
