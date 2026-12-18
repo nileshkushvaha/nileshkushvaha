@@ -1,125 +1,52 @@
-# Hi there, I'm Nilesh Kushvaha! 👋  
+# Nilesh Kushvaha
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Senior+React.js+Frontend+Developer;UI+Engineer;Problem+Solver;Team+Mentor&center=true&width=480&height=45">
-</div>  
+**Freelance full-stack developer and founder of [Cloudsoft Zone](https://www.cloudsoftzone.com)**<br>
+Laravel · React · Next.js · NestJS · New Delhi, India
 
-## 🚀 About Me  
+I build, modernise and support web applications for founders and small businesses. I have worked with PHP since 2017, on ERP, POS, government and finance platforms, and I now take on freelance projects full time.
 
-I’m a **Senior React.js Frontend Developer** with **8+ years of experience** in building scalable, high-performance, and user-friendly web applications. I specialize in **React.js, Redux, JavaScript/TypeScript, and PHP (Laravel & CakePHP)**, with a proven track record of delivering ERP, POS, and customer-facing platforms used by 200+ daily active users.  
+**Available for new projects:** [send me a message](https://nileshkushvaha.com/#contact) · [portfolio](https://nileshkushvaha.com) · [LinkedIn](https://www.linkedin.com/in/nileshkushvaha)
 
-- 💻 **Current Role**: Sr. Software Engineer at Xicom Technologies Ltd  
-- ⚡ **Expertise**: React.js SPAs, Redux Toolkit, Responsive UI, API Integration  
-- 🔄 **Past Experience**: Migrated legacy CakePHP apps into modern React.js SPAs  
-- 📊 **Key Projects**: ERP (GoGMGo), POS (GoPOSGo), Staff Portal (GoHRGo), QR Ordering Platform (Ordrr)  
-- 🎯 **Goal**: Building clean, scalable, and high-quality user interfaces  
+## What I can help with
 
----
+- **Custom web applications:** from database design and API to admin panel and public site
+- **Laravel repair and upgrades:** slow pages, failing jobs, old versions, unfinished code
+- **Payments and integrations:** Razorpay, Stripe, NTT DATA, SBI, C-DAC eSign and third-party APIs
+- **Automation and production support:** queues, scheduled jobs, deployment, backups and monitoring
 
-## 💼 Professional Experience  
+## Products I run
 
-### 💻 **Xicom Technologies Ltd — Sr. Software Engineer**  
-*Oct 2019 – Present | New Delhi, India*  
-- Built responsive and scalable SPAs with **React.js** for ERP, POS, and customer apps.  
-- Implemented **real-time order tracking** (Socket.io), reducing order times by 30%.  
-- Migrated **CakePHP ERP systems** to React.js, boosting maintainability & UI performance.  
-- Mentored junior developers and optimized UI with code-splitting, lazy loading & Redux Toolkit.  
+| Product | What it does | Built with |
+| --- | --- | --- |
+| [Calendar Sphere](https://calendarsphere.com) | Printable calendar and planner maker that creates vector PDFs in the browser | Astro, TypeScript, Preact |
+| [TalkSorted](https://talksorted.com) | Price comparison for AI voice agents and WhatsApp Business API providers | Next.js, NestJS, Prisma, MySQL |
+| [Cloudsoft Zone](https://www.cloudsoftzone.com) | Developer guides and an editor-checked software directory | Next.js, NestJS, Prisma, MySQL |
+| [Adelaide Sphere](https://adelaidesphere.com) | Local business directory and guides for Adelaide, Australia | Next.js, NestJS, Prisma, MySQL |
 
-### 🔧 **Silver Touch Technologies Ltd — Software Developer**  
-*Jul 2017 – Sep 2019 | New Delhi, India*  
-- Developed backend APIs with **Laravel & CakePHP** for finance and public service apps.  
-- Built scalable modules for **SIDBI** and **Film Facilitation Office**, enhancing API performance.  
+## Client work
 
----
-## 🛠️ Tech Stack
+| Project | What I built | Built with |
+| --- | --- | --- |
+| [Melbourne Sphere](https://melbournesphere.com) | Business directory and local guides for Melbourne, Australia | Next.js, NestJS, Prisma, MySQL |
+| [SIRI Education](https://sirieducation.com) | 1-on-1 tutoring platform with booking, payments, wallet and instructor payouts | Laravel, Filament, Livewire |
+| LogiMart | Logistics website with shipment tracking, quotation leads and a CMS | Laravel, Filament |
+| CA Manish Maurya | Chartered accountant website with consultation requests, blog and a CMS | Laravel, Filament, Livewire |
 
-<table align="center">
-  <tr>
-    <th align="center">🎨 Frontend</th>
-  </tr>
-  <tr>
-   <td align="center">
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" title="React.js"/> &nbsp;
-      <img src="https://img.shields.io/badge/React_Hooks-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Hooks" title="React Hooks"/> &nbsp;
-      <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white" alt="React Router" title="React Router"/> &nbsp;
-      <img src="https://img.shields.io/badge/SPA-Single_Page_Apps-blue?style=flat-square&logo=react&logoColor=white" alt="SPA" title="Single Page Applications"/> &nbsp;
-      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" title="Progressive Web Apps"/> &nbsp;
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" title="JavaScript (ES6+)"/> &nbsp;
-      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" title="TypeScript"/> &nbsp;
-      <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux" title="Redux / Redux Toolkit"/> &nbsp;
-      <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" title="Bootstrap"/> &nbsp;
-      <img src="https://img.shields.io/badge/Material_UI-0081CB?style=flat-square&logo=mui&logoColor=white" alt="Material UI" title="Material UI"/> &nbsp;
-      <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" title="Tailwind CSS"/> &nbsp;
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" title="HTML5"/> &nbsp;
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" title="CSS3"/>
-    </td>
-  </tr>
+Client and product code is private. I am happy to walk you through the architecture on a call.
 
-  <tr>
-    <th align="center">🔧 Backend & Database</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" title="PHP"/> &nbsp;
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" title="Laravel"/> &nbsp;
-      <img src="https://img.shields.io/badge/CakePHP-D33C43?style=flat-square&logo=cakephp&logoColor=white" alt="CakePHP" title="CakePHP"/> &nbsp;
-      <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" title="Node.js"/> &nbsp;
-      <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express.js" title="Express.js"/> &nbsp;
-      <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" title="MongoDB"/> &nbsp;
-      <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" title="MySQL"/> &nbsp;
-      <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white" alt="Socket.io" title="Socket.io"/> &nbsp;
-      <img src="https://img.shields.io/badge/JWT-black?style=flat-square&logo=JSON%20web%20tokens" alt="JWT" title="JSON Web Tokens"/> &nbsp;
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" title="Amazon Web Services"/>
-    </td>
-  </tr>
+## Before freelancing
 
-  <tr>
-    <th align="center">🛠 Tools & Testing</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" title="Git"/> &nbsp;
-      <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" title="Jest Testing Framework"/> &nbsp;
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" title="Postman API Testing"/> &nbsp;
-      <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" title="Jira Project Management"/> &nbsp;
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" title="GitHub"/> &nbsp;
-      <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" alt="Webpack" title="Webpack"/> &nbsp;
-      <img src="https://img.shields.io/badge/Babel-F9DC3E?style=flat-square&logo=babel&logoColor=black" alt="Babel" title="Babel"/>
-    </td>
-  </tr>
-</table>
+- **Module Lead, Silver Touch Technologies** (Jan to Dec 2026): Laravel workflows for the National Medical Commission platform, with payments and eSign
+- **Module Lead, Xicom Technologies and its sibling company Alcax Solutions** (Nov 2020 to Nov 2025): GoGMGo, a Singapore-based cloud ERP covering POS, accounting, inventory and labour
+- **Software Developer, Silver Touch Technologies** (from Jul 2017): loan application modules for SIDBI and the Film Facilitation Office permission platform
+
+## Tech I use
+
+- **Backend:** PHP, Laravel, CakePHP, Node.js, NestJS, REST APIs
+- **Frontend:** React, Next.js, Astro, TypeScript, Livewire, Tailwind CSS
+- **Data:** MySQL, PostgreSQL, Redis, Prisma
+- **Delivery:** Filament, Git, CI/CD, Linux, AWS, PHPUnit, Pest, Vitest
 
 ---
 
-## 🎯 Current Focus   
-
-- 🔥 Building **scalable React.js SPAs** with performance-first architecture  
-- 🌱 Enhancing expertise in **TypeScript & Node.js**  
-- ⚡ Exploring **real-time data apps** with WebSockets & Socket.io  
-- 🤝 Mentoring junior developers and contributing to **clean code practices**  
-- 👨‍💻 Growing into **Tech Leadership**, focusing on architecture decisions and team mentorship  
-- 🤖 Experimenting with **AI/ML integrations** (chatbots, recommendation systems) in web apps  
-- ☁️ Learning **Cloud & DevOps (AWS, CI/CD pipelines)** to deliver production-ready solutions  
-
----
-
-## 🤝 Let's Connect & Collaborate!
-
-<div align="center">
-
-**I'm always excited to work on projects that solve real-world problems!**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nileshkushvaha)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/nileshkushvaha)
-[![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@nileshkushvaha)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://nileshkushvaha.com)
-
-</div>  
-
----
-<div align="center">
-  
-⭐ If you find my repositories interesting, don’t forget to star them!  
-*Let’s build great UIs together 🚀*  
-
-</div>  
+**Have a project in mind?** [Tell me what you need](https://nileshkushvaha.com/#contact), or see [Cloudsoft Zone services](https://www.cloudsoftzone.com/services).
