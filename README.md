@@ -1,6 +1,6 @@
-<a href="https://nileshkushvaha.com"><img src="assets/banner.svg" width="100%" alt="Nilesh Kushvaha. Full stack developer. I build, fix and upgrade web apps."></a>
+<a href="https://nileshkushvaha.com"><img src="assets/banner.svg" width="100%" alt="Nilesh Kushvaha. Lead developer. I build, fix and upgrade web apps."></a>
 
-I am a freelance developer in New Delhi, India, and the founder of [Cloudsoft Zone](https://www.cloudsoftzone.com). In 9+ years I have worked on ERP, POS, government and finance platforms.
+I am a lead developer in New Delhi, India, available for freelance work, and the founder of [Cloudsoft Zone](https://www.cloudsoftzone.com). In 9+ years I have worked on ERP, POS, government and finance platforms.
 
 <a href="https://nileshkushvaha.com/#contact"><img src="assets/button-project.svg" height="40" alt="Start a project"></a>&nbsp;&nbsp;<a href="https://nileshkushvaha.com/#health-check"><img src="assets/button-check.svg" height="40" alt="Free Laravel health check"></a>
 
