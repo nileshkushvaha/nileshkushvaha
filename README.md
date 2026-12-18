@@ -88,7 +88,7 @@ Client and product code is private. I am happy to walk you through the architect
 - **Module Lead, Silver Touch Technologies** (Jan to Dec 2026): Laravel workflows for the [National Medical Commission](https://nmc.org.in) platform, with payments and eSign
 - **Module Lead, Alcax Solutions** (Apr to Nov 2025): the same GoGMGo product, after an internal transfer from its sibling company Xicom
 - **Module Lead, Xicom Technologies** (Dec 2022 to Mar 2025): [GoGMGo](https://gogmgo.com), a Singapore-based cloud ERP covering POS, accounting, inventory and labour
-- **Senior Software Engineer, Xicom Technologies** (Nov 2020 to Dec 2022): Laravel and CakePHP backend modules, admin dashboards and integrations
+- **Senior Software Engineer, Xicom Technologies** (Nov 2020 to Dec 2022): backend modules, admin dashboards and integrations for GoGMGo and other Laravel and CakePHP applications
 - **Software Developer, Silver Touch Technologies** (Jul 2017 to Sep 2019): PHP, CakePHP and Laravel applications for finance and public-sector clients
 
 ## Tech I use
