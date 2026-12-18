@@ -1,16 +1,15 @@
 # Nilesh Kushvaha
 
-**Freelance full-stack developer and founder of [Cloudsoft Zone](https://www.cloudsoftzone.com)**<br>
-Laravel · React · Next.js · NestJS · New Delhi, India
+**Laravel developer: I fix and upgrade Laravel apps and build custom web apps. Founder, [Cloudsoft Zone](https://www.cloudsoftzone.com).**
 
-I build, modernise and support web applications for founders and small businesses. I have worked with PHP since 2017, on ERP, POS, government and finance platforms, and I now take on freelance projects full time.
+10+ years across ERP, POS, government and finance platforms. Based in New Delhi, India, and freelancing full time.
 
-**Available for new projects:** [send me a message](https://nileshkushvaha.com/#contact) · [nilesh@cloudsoftzone.com](mailto:nilesh@cloudsoftzone.com) · [portfolio](https://nileshkushvaha.com) · [LinkedIn](https://www.linkedin.com/in/nileshkushvaha)
+**Hire me:** [get a free Laravel health check](https://nileshkushvaha.com/#health-check) · [send me a message](https://nileshkushvaha.com/#contact) · [nilesh@cloudsoftzone.com](mailto:nilesh@cloudsoftzone.com) · [LinkedIn](https://www.linkedin.com/in/nileshkushvaha)
 
 ## What I can help with
 
-- **Custom web applications:** from database design and API to admin panel and public site
 - **Laravel repair and upgrades:** slow pages, failing jobs, old versions, unfinished code
+- **Custom web applications:** from database design and API to admin panel and public site
 - **Payments and integrations:** Razorpay, Stripe, NTT DATA, SBI, C-DAC eSign and third-party APIs
 - **Automation and production support:** queues, scheduled jobs, deployment, backups and monitoring
 
@@ -19,7 +18,7 @@ I build, modernise and support web applications for founders and small businesse
 <table>
   <tr>
     <td width="33%" align="center"><a href="https://calendarsphere.com"><img src="assets/calendar-sphere.jpg" alt="Calendar Sphere home page"><br>Calendar Sphere</a></td>
-    <td width="33%" align="center"><a href="https://talksorted.com"><img src="assets/talksorted.jpg" alt="TalkSorted home page"><br>TalkSorted</a></td>
+    <td width="33%" align="center"><a href="https://www.cloudsoftzone.com"><img src="assets/cloudsoft-zone.jpg" alt="Cloudsoft Zone home page"><br>Cloudsoft Zone</a></td>
     <td width="33%" align="center"><a href="https://adelaidesphere.com"><img src="assets/adelaide-sphere.jpg" alt="Adelaide Sphere home page"><br>Adelaide Sphere</a></td>
   </tr>
   <tr>
@@ -34,7 +33,6 @@ I build, modernise and support web applications for founders and small businesse
 | Product | What it does | Built with |
 | --- | --- | --- |
 | [Calendar Sphere](https://calendarsphere.com) | Printable calendar and planner maker that creates vector PDFs in the browser | Astro, TypeScript, Preact |
-| [TalkSorted](https://talksorted.com) | Price comparison for AI voice agents and WhatsApp Business API providers | Next.js, NestJS, Prisma, MySQL |
 | [Cloudsoft Zone](https://www.cloudsoftzone.com) | Developer guides and an editor-checked software directory | Next.js, NestJS, Prisma, MySQL |
 | [Adelaide Sphere](https://adelaidesphere.com) | Local business directory and guides for Adelaide, Australia | Next.js, NestJS, Prisma, MySQL |
 
@@ -57,10 +55,17 @@ Client and product code is private. I am happy to walk you through the architect
 
 ## Tech I use
 
-- **Backend:** PHP, Laravel, CakePHP, Node.js, NestJS, REST APIs
-- **Frontend:** React, Next.js, Astro, TypeScript, Livewire, Tailwind CSS
-- **Data:** MySQL, PostgreSQL, Redis, Prisma
-- **Delivery:** Filament, Git, CI/CD, Linux, AWS, PHPUnit, Pest, Vitest
+PHP · Laravel · Livewire · Filament · React · Next.js · NestJS · MySQL
+
+## Latest from the blog
+
+<!-- BLOG:START -->
+- [Fix MySQL ERROR 1785: 'Statement violates GTID consistency'](https://www.cloudsoftzone.com/blog/mysql-statement-violates-gtid-consistency-error-1785-fix)
+- [Running Next.js on Vite with Vinext: evaluation and migration guide](https://www.cloudsoftzone.com/blog/vinext-nextjs-on-vite-migration-guide)
+- [What's new in WordPress 7.2: features and a plugin and theme compatibility checklist](https://www.cloudsoftzone.com/blog/whats-new-in-wordpress-7-2-plugin-theme-compatibility-checklist)
+- [Upgrading a Laravel app to PHP 8.6: compatibility, deprecations and tests](https://www.cloudsoftzone.com/blog/upgrade-laravel-app-to-php-8-6-compatibility-test-plan)
+- [What's new in PHP 8.6: partial function application, clamp(), Duration and more](https://www.cloudsoftzone.com/blog/whats-new-in-php-8-6-partial-application-clamp-duration)
+<!-- BLOG:END -->
 
 ---
 
