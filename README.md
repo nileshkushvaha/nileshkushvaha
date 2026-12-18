@@ -80,7 +80,7 @@ I am a lead developer in New Delhi, India, available for freelance work, and the
 
 - [nestjs-react-booking-demo](https://github.com/nileshkushvaha/nestjs-react-booking-demo): a booking app in NestJS and React where two people can never book the same time, with login and tests
 - [laravel-razorpay-demo](https://github.com/nileshkushvaha/laravel-razorpay-demo): Razorpay payments, webhooks and refunds in Laravel 13, with tests
-- [react-currency-converter](https://github.com/nileshkushvaha/react-currency-converter): a converter in React and TypeScript that keeps working when the rate service is down, with tests
+- [react-currency-converter](https://github.com/nileshkushvaha/react-currency-converter): a converter in React and TypeScript that keeps working when the rate service is down, with tests ([live demo](https://nileshkushvaha.github.io/react-currency-converter/))
 - [laravel-production-checklist](https://github.com/nileshkushvaha/laravel-production-checklist): what to check before a Laravel app goes live, and when upgrading to Laravel 13
 
 Client and product code is private. I am happy to walk you through the architecture on a call.
