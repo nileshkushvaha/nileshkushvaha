@@ -1,8 +1,7 @@
 name: Latest from the blog
 
+# The daily run is a cron job on the owner's server. This is the manual fallback.
 on:
-  schedule:
-    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
