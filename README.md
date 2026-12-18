@@ -1,6 +1,6 @@
 <a href="https://nileshkushvaha.com"><img src="assets/banner.svg" width="100%" alt="Nilesh Kushvaha. Full stack developer. I build, fix and upgrade web apps."></a>
 
-I am a freelance developer in New Delhi, India, and the founder of [Cloudsoft Zone](https://www.cloudsoftzone.com). In 10+ years I have worked on ERP, POS, government and finance platforms.
+I am a freelance developer in New Delhi, India, and the founder of [Cloudsoft Zone](https://www.cloudsoftzone.com). In 9+ years I have worked on ERP, POS, government and finance platforms.
 
 <a href="https://nileshkushvaha.com/#contact"><img src="assets/button-project.svg" height="40" alt="Start a project"></a>&nbsp;&nbsp;<a href="https://nileshkushvaha.com/#health-check"><img src="assets/button-check.svg" height="40" alt="Free Laravel health check"></a>
 
@@ -76,13 +76,19 @@ I am a freelance developer in New Delhi, India, and the founder of [Cloudsoft Zo
   </tr>
 </table>
 
+## Public code
+
+- [laravel-razorpay-demo](https://github.com/nileshkushvaha/laravel-razorpay-demo): Razorpay payments, webhooks and refunds in Laravel 13, with tests
+- [laravel-production-checklist](https://github.com/nileshkushvaha/laravel-production-checklist): what to check before a Laravel app goes live, and when upgrading to Laravel 13
+
 Client and product code is private. I am happy to walk you through the architecture on a call.
 
 ## Before freelancing
 
 - **Module Lead, Silver Touch Technologies** (Jan to Dec 2026): Laravel workflows for the [National Medical Commission](https://nmc.org.in) platform, with payments and eSign
-- **Module Lead, Xicom Technologies and its sibling company Alcax Solutions** (Nov 2020 to Nov 2025): [GoGMGo](https://gogmgo.com), a Singapore-based cloud ERP covering POS, accounting, inventory and labour
-- **Software Developer, Silver Touch Technologies** (from Jul 2017): PHP, CakePHP and Laravel applications for finance and public-sector clients
+- **Module Lead, Alcax Solutions** (Apr to Nov 2025): the same GoGMGo product, after an internal transfer from its sibling company Xicom
+- **Module Lead, Xicom Technologies** (Nov 2020 to Mar 2025): [GoGMGo](https://gogmgo.com), a Singapore-based cloud ERP covering POS, accounting, inventory and labour
+- **Software Developer, Silver Touch Technologies** (Jul 2017 to Sep 2019): PHP, CakePHP and Laravel applications for finance and public-sector clients
 
 ## Tech I use
 
