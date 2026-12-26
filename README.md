@@ -103,11 +103,11 @@ Client and product code is private. I am happy to walk you through the architect
 ## Latest from the blog
 
 <!-- BLOG:START -->
+- [TypeScript 7.1: what's new, what breaks and how to upgrade from 7.0](https://www.cloudsoftzone.com/blog/typescript-7-1-whats-new-upgrade-from-7-0)
 - [Fix MySQL ERROR 1785: 'Statement violates GTID consistency'](https://www.cloudsoftzone.com/blog/mysql-statement-violates-gtid-consistency-error-1785-fix)
 - [Running Next.js on Vite with Vinext: evaluation and migration guide](https://www.cloudsoftzone.com/blog/vinext-nextjs-on-vite-migration-guide)
 - [What's new in WordPress 7.2: features and a plugin and theme compatibility checklist](https://www.cloudsoftzone.com/blog/whats-new-in-wordpress-7-2-plugin-theme-compatibility-checklist)
 - [Upgrading a Laravel app to PHP 8.6: compatibility, deprecations and tests](https://www.cloudsoftzone.com/blog/upgrade-laravel-app-to-php-8-6-compatibility-test-plan)
-- [What's new in PHP 8.6: partial function application, clamp(), Duration and more](https://www.cloudsoftzone.com/blog/whats-new-in-php-8-6-partial-application-clamp-duration)
 <!-- BLOG:END -->
 
 ---
